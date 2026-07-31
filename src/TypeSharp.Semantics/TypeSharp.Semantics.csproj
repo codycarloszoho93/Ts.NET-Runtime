@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>TypeSharp.Semantics</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\TypeSharp.Syntax\TypeSharp.Syntax.csproj" />
+  </ItemGroup>
+</Project>
